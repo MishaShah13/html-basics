@@ -1,0 +1,84 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMS.BASIC</title>
+</head>
+<body>
+    
+        <label for="name"></label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" pattern="[A-Za-z]{3,}" title="only letters, minimum 3 characters" required>
+        
+    
+        <label for="gender"></label>
+        <select id="gender" name="gender" required>
+        <option value="" disabled selected hidden>-----select-------</option>
+        <option value="male">male</option>
+        <option value="female">female</option>
+        <option value="prefer not to say">prefer not to say</option>
+
+
+
+        <label for="password"></label>
+        <input type="password" id="password" placeholder="enter password">
+        <label for="date"></label>
+        <input type="date" id="date" placeholder="enter date">
+        <label for="age"></label>
+        <input type="age" id="age" placeholder="enter age">
+
+
+        
+        <form> 
+            <label><b>select gender</b></label><br>
+
+            <input type="radio" name="gender" value="male" required>
+            <label for="male">male</label><br>
+            <input type="radio" name="gender" value="female" required>
+            <label for="female">female</label><br>
+            <input type="radio" name="gender" value="prefer not to say" required>
+            <label for="prefer not to say">prefer not to say</label>
+        </form>
+
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <form>
+        <label><b>select your fav season</b></label><br>
+
+        <input type="radio" id="summer"name="season" value="summer" required>
+        <label for="summer">summer</label><br>
+        <input type="radio" id="winter" name="season" value="winter" required>
+        <label for="winter">winter</label><br>
+        <input type="radio" id="rainy" name="season" value="rainy" required>
+        <label for="rainy">rainy</label><br>
+        <input type="radio" id="autumn" name="season" value="autumn" required>
+        <label for="autumn">autumn</label><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+
+
+<form>
+
+<label>
+    <b>select your hobbies</b><br>
+</label>
+<input type="checkbox" id="reading" name="hobby" value="reading">
+<label for="reading">Reading</label><br>
+<input type="checkbox" id="traveling" name="hobby" value="traveling">
+<label for="traveling">Traveling</label><br>
+
+<input type="submit" value="Submit">
+
+
+</form>
+
+
+
+
+
+</body>
+</html>
